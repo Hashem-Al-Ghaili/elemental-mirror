@@ -1,5 +1,7 @@
 # Elemental Mirror
 
+**Created by: Hashem Al-Ghaili**
+
 Fire, ice, water, lightning and magic from your own hands and mouth, live in your browser through your webcam.
 
 **Try it:** open the link on this repository's Pages site in Chrome or Edge on a computer, click **Start camera**, and allow the camera.
